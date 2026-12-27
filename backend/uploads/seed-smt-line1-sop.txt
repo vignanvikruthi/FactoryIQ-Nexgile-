@@ -1,0 +1,10 @@
+NEXGILE - FACTORYIQ DOCUMENT VAULT
+Document Code: DOC-404
+Title: SMT Line 1 Changeover SOP
+Category: SOP / Work Instruction
+Organization: AeroVolt Robotics
+Version: 2.0  |  Status: Approved
+Uploaded By: David Chen
+
+Summary / Notes:
+Standard operating procedure for stencil wipe, feeder verification, and first-article AOI check.

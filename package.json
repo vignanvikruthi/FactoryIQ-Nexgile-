@@ -1,0 +1,14 @@
+{
+  "name": "nexgile-factoryiq",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NEXGILE - FactoryIQ Manufacturing Excellence Portal",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "node backend/src/server.js",
+    "seed": "node backend/src/seed.js",
+    "dev": "node scripts/dev.js"
+  }
+}

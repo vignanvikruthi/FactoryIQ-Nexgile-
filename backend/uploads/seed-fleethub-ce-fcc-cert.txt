@@ -1,0 +1,10 @@
+NEXGILE - FACTORYIQ DOCUMENT VAULT
+Document Code: DOC-407
+Title: FleetHub 5G CE & FCC Compliance Cert
+Category: PPAP / Compliance
+Organization: AeroVolt Robotics
+Version: 1.0  |  Status: Approved
+Uploaded By: Henrik Lindqvist
+
+Summary / Notes:
+Accredited lab test summary for FCC Part 15B and CE RED compliance.

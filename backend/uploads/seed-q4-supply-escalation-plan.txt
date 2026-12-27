@@ -1,0 +1,10 @@
+NEXGILE - FACTORYIQ DOCUMENT VAULT
+Document Code: DOC-406
+Title: Q4 Supply Allocation & Escalation Plan
+Category: Project Plan
+Organization: AeroVolt Robotics
+Version: 1.2  |  Status: Approved
+Uploaded By: Marcus Vance
+
+Summary / Notes:
+Contingency sourcing schedule for 1200V SiC MOSFETs and expedited air freight approvals.

@@ -1,0 +1,10 @@
+NEXGILE - FACTORYIQ DOCUMENT VAULT
+Document Code: DOC-401
+Title: AV-X9 LiDAR Mechanical ICD Rev 2.4
+Category: CAD / Drawing
+Organization: AeroVolt Robotics
+Version: 2.4  |  Status: Approved
+Uploaded By: Claire Beaumont
+
+Summary / Notes:
+Interface control dimensions, mounting torque specs, and IP67 sealing tolerances for AV-X9 LiDAR module.

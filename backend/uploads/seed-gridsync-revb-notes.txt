@@ -1,0 +1,10 @@
+NEXGILE - FACTORYIQ DOCUMENT VAULT
+Document Code: DOC-408
+Title: GridSync Inverter Control Schematic Rev B
+Category: Engineering Spec
+Organization: GridNova Energy
+Version: 1.4  |  Status: In Review
+Uploaded By: Priya Nair
+
+Summary / Notes:
+PCB grounding revision notes addressing 142 MHz EMC pre-compliance spike.

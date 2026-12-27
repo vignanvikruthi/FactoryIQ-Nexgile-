@@ -1,0 +1,10 @@
+NEXGILE - FACTORYIQ DOCUMENT VAULT
+Document Code: DOC-402
+Title: PDU 48V PPAP Level 3 Package
+Category: PPAP / Compliance
+Organization: AeroVolt Robotics
+Version: 1.8  |  Status: In Review
+Uploaded By: Sofia Alvarez
+
+Summary / Notes:
+Control plan, PFMEA summary, Gage R&R results, and initial process capability (Cpk 1.48).

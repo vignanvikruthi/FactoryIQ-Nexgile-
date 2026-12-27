@@ -1,0 +1,10 @@
+NEXGILE - FACTORYIQ DOCUMENT VAULT
+Document Code: DOC-405
+Title: OptiLens Thermal Shock Failure Analysis
+Category: Quality Report
+Organization: MediSyn Diagnostics
+Version: 0.9  |  Status: Draft
+Uploaded By: Sofia Alvarez
+
+Summary / Notes:
+Microscopy images and thermal expansion root cause investigation for NCR-3041.
